@@ -19,7 +19,7 @@ contact = Contact.new
 contact["first_name"] = "Tim"
 contact["last_name"] = "Cook"
 contact["email"] = "tim@apple.com"
-contact["company_id"] = apple["id"]
+contact["company_id"] = apple["id"] #when we connect databases, we assign via "id"
 contact.save
 
 contact = Contact.new
@@ -49,7 +49,7 @@ apple = Company.find_by({ "name" => "Apple" })
 # next, query to find all rows in contacts with relationship to Apple
 # "talk" to the contacts table using the Contact model:
 
-apple_contacts = Contact.where({ "company_id" => apple["id"] })
+apple_contacts = Contact.where({ "company_id" => apple["id"] }) #pulling by primary key
 puts apple_contacts.inspect
 
 puts "Contacts at Apple: #{apple_contacts.count}"

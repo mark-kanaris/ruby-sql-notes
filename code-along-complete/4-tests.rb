@@ -64,7 +64,7 @@ end
 
 # --- Test: Delete a company ---
 
-updated.destroy
+updated.destroy #conditional check
 
 if Company.all.count == 0
   puts "PASS: delete - company count is 0"

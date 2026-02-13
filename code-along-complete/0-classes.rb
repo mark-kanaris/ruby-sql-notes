@@ -3,7 +3,9 @@
 # should be the top-level directory (i.e. /workspace/your-app/) and then run:
 # rails runner code-along-complete/0-classes.rb
 
-# String Class
+# String Class --> how we connect to the rows in an entity
+#  a class is way to encapsulate a type of thing that has shared behavior
+#  .class shows what type of variable
 
 bens_favorite_food = "sushi"
 brians_favorite_food = "tacos"
@@ -17,6 +19,9 @@ puts bens_favorite_food.upcase
 puts brians_favorite_food.upcase
 
 # Our own class
+# can create own class of variables using the definition
+
+
 class Dog < Hash
 
   def speak
@@ -25,7 +30,7 @@ class Dog < Hash
 
 end
 
-jenkins = Dog.new
+jenkins = Dog.new --> #Dog is a class 
 jenkins["name"] = "Jenkins"
 puts jenkins.class
 puts jenkins.speak

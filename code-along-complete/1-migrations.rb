@@ -3,6 +3,19 @@
 # should be the top-level directory (i.e. /workspace/your-app/) and then run:
 # rails runner code-along-complete/1-migrations.rb
 
+
+# migrations/migrating is the layer between the data layer and development layer 
+# use the langugage we are building our app 
+# ORM is how we connect data layer to development
+# Rails is ORM which is an open source framework built on ruby
+
+
+
+
+
+
+
+
 # ------------------------------------------------
 # Note: no code is needed in this file.
 # Execute steps below in terminal and other files.

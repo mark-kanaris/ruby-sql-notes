@@ -1,3 +1,5 @@
+-- dont need to run this, just for reference
+
 CREATE TABLE salespeople (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   first_name TEXT,
